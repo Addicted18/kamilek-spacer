@@ -150,7 +150,7 @@ header button{min-height:31px;width:33px;padding:0}
 #design fieldset{margin:0 0 17px;border:none;padding:0;min-width:0}
 #design legend{font-weight:650;font-size:14px;letter-spacing:-.2px;margin:0 0 7px;padding:0}
 .themes{display:grid;grid-template-columns:1fr 1fr;gap:7px}
-#designBody button{white-space:normal;overflow-wrap:normal;background:#fffaf0;border:1px solid #d9dacf;min-width:0;padding:7px 4px;flex:1;font-size:12px}
+ #designBody button{white-space:normal;overflow-wrap:normal;background:#fffaf0;border:1px solid #d9dacf;min-width:0;padding:7px 4px;flex:1;font-size:12px}
 #designBody button:hover{border-color:#748672}
 #designBody button.on{box-shadow:inset 0 0 0 1px var(--ink);border-color:var(--ink);color:var(--ink);background:#e6ede3}
 #designBody .themes button,#designBody .materials button{flex-direction:column;gap:6px;padding:7px}
@@ -194,7 +194,9 @@ body:has(#places:not([hidden]),#help:not([hidden]),#journey:not([hidden]),#optio
 @media(max-width:750px){
  #designBar{bottom:calc(var(--pad) + 70px);gap:2px}
  #designBar #editDesign{font-size:12px;padding:0 7px}
- #actions{bottom:calc(var(--pad) + 202px);max-width:calc(100vw - 14px);gap:4px;width:auto;min-width:90%}
+ #place{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ #brand>div{min-width:0}#brand{max-width:calc(100vw - 194px)}
+ #actions{bottom:calc(var(--pad) + 229px);max-width:calc(100vw - 14px);gap:4px;width:auto;min-width:90%}
  #actions button{font-size:12px;padding:9px 10px}
  #pad{bottom:calc(var(--pad) + 120px)}
  #mapbox{bottom:calc(var(--pad) + 124px)}
@@ -1330,7 +1332,7 @@ function atRoom(){
  }
  if(z<0&&x>6.49&&x<11.97&&z>-3.85)return 'Taras';
  if(x<0||x>11.56||z<0||z>9.06)return z>9.06?'Przed domem':'Ogród';
- if(x<3.11)return z<4.53?'Gabinet':'Pokój gościnny';
+ if(x<3.11)return z<4.53?'Gabinet':areas[6][0];
  if(z>5.61&&x<5.258)return 'Łazienka na dole';
  if(x<6.53)return z>6.80?'Wiatrołap':z<2.1?'Schody':'Hol';
  if(z>6.076&&x<8.18)return 'Pom. techniczne';
